@@ -1,0 +1,14 @@
+{
+  "name": "pawdays",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "node server/dev.mjs",
+    "start": "node server/dev.mjs",
+    "test": "node --test server/community.test.mjs"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
